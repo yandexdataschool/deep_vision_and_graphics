@@ -1,0 +1,8 @@
+# Suggested binary-wheel environment for Linux x86_64, Python 3.10, NVIDIA CUDA 12.4.
+--extra-index-url https://download.pytorch.org/whl/cu124
+--find-links https://docs.gsplat.studio/whl/gsplat/
+torch==2.4.1+cu124
+gsplat==1.5.3+pt24cu124
+numpy==1.26.4
+Pillow>=9.1
+tqdm>=4.64
